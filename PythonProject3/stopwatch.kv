@@ -1,0 +1,26 @@
+# stopwatch.kv
+
+BoxLayout:
+    orientation: 'vertical'
+
+    Label:
+        id: time_label
+        text: "00:00:00"
+        font_size: 100
+        size_hint_y: 0.8
+
+    BoxLayout:
+        size_hint_y: 0.2
+
+        Button:
+            id: start_button
+            text: "Iniciar"
+            on_press: app.start_stopwatch(self)
+
+        Button:
+            text: "Pausar"
+            on_press: app.pause_stopwatch(self)
+
+        Button:
+            text: "Resetar"
+            on_press: app.reset_stopwatch(self)
